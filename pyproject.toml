@@ -1,0 +1,14 @@
+[project]
+name = "nani-nan"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "<3.10,>=3.9"
+dependencies = [
+    "scikit-learn<0.25.0",
+    "scipy<1.9.0",
+    "skl2onnx<1.17.0",
+    "onnx<1.17",
+]
+[tool.uv.extra-build-dependencies]
+scikit-learn = ["pkg_resources"]
